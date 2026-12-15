@@ -1,0 +1,26 @@
+{
+  "title": "Easy quantum groups with normal coordinates",
+  "description": "<p>Preprint (54 pages, PDF and LaTeX source).</p><p>We classify the easy quantum groups between the symmetric group and the free unitary group whose coordinates commute with their adjoints, as families in all dimensions. We list the continuous families.</p><p>In the monomial case we make 3 successive choices. We choose the subgroup of words in the row sums commuting with all supports, an invariant normal subgroup giving the diagonal torus, and a lower set in a partially ordered set of optional crossings. Even with the first 2 subgroups fixed and the diagonal group free, the crossings alone can give continuum many families.</p><p>We also prove that the balanced partitions and the marked diagonal tori determine the quantum group. Taking powers of the individual coordinates preserves easiness in the monomial case. For a family defined by braid relations, we compute the change in the classical version under squaring and a sixth moment which detects the braid relation.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Universit\u00e9",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.3"
+    }
+  ],
+  "keywords": [
+    "easy quantum groups",
+    "normal coordinates",
+    "two-colored partitions",
+    "reflection groups",
+    "diagonal tori",
+    "hyperoctahedral quantum groups",
+    "braid relations",
+    "Haar integration"
+  ]
+}
